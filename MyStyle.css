@@ -118,3 +118,59 @@ nav {display: flex;   justify-content: space-around; gap: 30px; padding: 15px; b
 
 nav a {text-decoration: none; color: black;     text-align: center; flex:1;
 }
+
+#myCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+
+#myCanvas {
+    display: block;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Put the sliders on the left */
+table {
+    position: absolute;
+    top: 150px;
+    left: 20px;
+    width: 500px;
+}
+
+/* Stack the controls vertically */
+table tr {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+table td {
+    text-align: left;
+}
+
+/* Keep the descriptive paragraph below the controls */
+body > p {
+    margin-top: 30px;
+}
+
+table td {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+table td input[type="range"] {
+    display: block;
+}
+
+table td p {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
