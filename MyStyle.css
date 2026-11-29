@@ -15,11 +15,11 @@ border-spacing:10px;/*10;*/
     width:100%;
     /*align:center;*/
              text-align:center;
-    position: absolute;
+    /* position: absolute;
     top: 150px;
     left: 20px;
     width: 500px;
-    
+     */
     }
 
 .a2{
@@ -46,7 +46,7 @@ border-spacing:10px;/*10;*/
     
     h1{
      /*font-size:40px;  */
-    font-size:clamp(2.8rem, 4.6vw,7rem);/*4.5rem;*/
+    font-size:3.5rem;/*clamp(2.8rem, 4.6vw,7rem);/*4.5rem;*/
      text-align:center;
      font-style:italic;
      color:black; 
@@ -59,7 +59,7 @@ border-spacing:10px;/*10;*/
 
     h2{
      /*font-size:40px;  */
-    font-size:clamp(calc(2.8rem*1), calc(4.6vw*1),calc(7rem*1));/*4.5rem;*/
+    font-size:2.8rem;/*clamp(calc(2.8rem*1), calc(4.6vw*1),calc(7rem*1));/*4.5rem;*/
      text-align:center;
      /*font-style:italic;*/
         font-style:normal;
@@ -73,7 +73,7 @@ border-spacing:10px;/*10;*/
 
     h3{
      /*font-size:40px;  */
-    font-size:clamp(1.96rem, 3.22vw, 4.9rem);;/*4.5rem;*/
+    font-size:1.96rem;/*clamp(1.96rem, 3.22vw, 4.9rem);;/*4.5rem;*/
      text-align:center;
      font-style:italic;
      color:black; 
@@ -114,7 +114,7 @@ nav {display: flex;   justify-content: space-around; gap: 30px; padding: 15px; b
 nav a {text-decoration: none; color: black;     text-align: center; flex:1;
 }
 
-#myCanvas {
+/* #myCanvas {
     position: absolute;
     top: 0;
     left: 0;
@@ -123,8 +123,14 @@ nav a {text-decoration: none; color: black;     text-align: center; flex:1;
     margin-top: 100px;
     margin-left: auto;
     margin-right: auto;
-}
-
+} */
+/* #myCanvas {
+    /*position: fixed;*/
+    /* top: 0;
+    left: 0;
+    z-index: -1;
+    display: block; */
+/* } */ 
 /* Put the sliders on the left */
 
 /* Stack the controls vertically */
@@ -153,4 +159,72 @@ table td p {
     margin: 0;
     padding: 0;
     text-align: left;
+}
+/* 
+:root {
+    --canvas-top: 150px;
+    --canvas-left: 250px;/*1px;*/
+    /* --canvas-width: 75%;
+} */
+
+/* #myCanvas { */
+    /*position: absolute;*/
+    /* top: var(--canvas-top);
+    left: var(--canvas-left);
+    width: var(--canvas-width);
+    height: auto;
+    z-index: -1;
+} */ 
+/* #myCanvas {
+    width: 20%;/*75%;*/
+    /* height: auto; */
+/* } */
+/* #myCanvas {
+    width: 200px;
+    height: 800px;
+} */
+/* #myCanvas {
+    width: 85%;/*100%;/*R%/*85%;*/
+    /* height: auto;
+/* } */ 
+
+:root {
+    --canvas-top: 0px/*150px;*/
+    --canvas-left: 250px;
+    --canvas-width: 85%;
+}
+
+#myCanvas {
+    position: relative;
+    top: var(--canvas-top);
+    left: var(--canvas-left);
+
+    width: var(--canvas-width);
+    height: auto;
+
+    display: block;
+    z-index: -1;
+}
+
+/*Set up for Ideal Gas*/
+
+
+.controlling1 {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.controlling1 table {
+    margin-top: 30px;
+    width: 300px;
+    flex-shrink: 0;
+}
+
+
+.controlling1 #myCanvas {
+    position: static;
+    width: 85%;
+    height: auto;
 }
