@@ -31,6 +31,15 @@
   
 
 
+<p>See the particles that make the gasses we see. Observe how different factors can affect the distributions of speeds and the general behavior of the gas.</p>
+
+
+
+
+
+<div class="controlling1">
+
+
 
 <!-- <Button> -->
   <table>
@@ -58,12 +67,12 @@
 </tr>
 </table>
 
-<p>See the particles that make the gasses we see. Observe how different factors can affect the distributions of speeds and the general behavior of the gas.</p>
+<!-- <p>See the particles that make the gasses we see. Observe how different factors can affect the distributions of speeds and the general behavior of the gas.</p> -->
 
 <canvas id="myCanvas" style="border:0px solid"></canvas>
 
 
-
+</div>
 
 
 
@@ -122,18 +131,73 @@ function closeAlert() {
 
 
 	// canvas setup - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+/*
+// 	var canvas = document.getElementById("myCanvas");
+// 	var c = canvas.getContext("2d");
 
-	var canvas = document.getElementById("myCanvas");
-	var c = canvas.getContext("2d");
 
 
+// 	canvas.width = 3840;
+// 	canvas.height = canvas.width * (window.innerHeight)/(window.innerWidth);
+// 	canvas.style.width = `${window.innerWidth}px`;
+// canvas.style.height = `${window.innerHeight}px`;
 
-	canvas.width = 3840;
-	canvas.height = canvas.width * (window.innerHeight)/(window.innerWidth);
-	canvas.style.width = `${window.innerWidth}px`;
-canvas.style.height = `${window.innerHeight}px`;
+// var canvas = document.getElementById("myCanvas");
+// var c = canvas.getContext("2d");
+
+// function resizeCanvas() {
+
+//     var rect = canvas.getBoundingClientRect();
+//     var dpr = window.devicePixelRatio || 1;
+
+//     canvas.width = Math.round(rect.width * dpr);
+//     canvas.height = Math.round(rect.height * dpr);
+
+//     c.setTransform(dpr, 0, 0, dpr, 0, 0);
+// }
+
+// resizeCanvas();
+
+// window.addEventListener("resize", resizeCanvas);
+
+
+// var canvas = document.getElementById("myCanvas");
+// var c = canvas.getContext("2d");
+
+// function resizeCanvas() {
+
+//     canvas.width = 3840;
+//     canvas.height = 3840 * window.innerHeight / window.innerWidth;
+
+// //     canvas.style.width = window.innerWidth + "px";
+// //     canvas.style.height = window.innerHeight + "px";
+// // }
+
+// // resizeCanvas();
+*/
+// window.addEventListener("resize", resizeCanvas);
   //document.body.style.zoom = (window.innerWidth - 10)/(canvas.width);
-	var boxScaled = 2e-9;
+
+
+var canvas = document.getElementById("myCanvas");
+var c = canvas.getContext("2d");
+
+function resizeCanvas() {
+    canvas.width = 3840;
+    canvas.height = 3840 * window.innerHeight / window.innerWidth;
+
+//    canvas.style.width = window.innerWidth + "px";
+  //  canvas.style.height = window.innerHeight + "px";
+
+    // Redraw your simulation here if necessary.
+}
+
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
+
+
+
+  var boxScaled = 2e-9;
 	var boxScale = boxScaled*10;
   var scaleUp = 1.2
 	var Scale = boxScale/scaleUp;
@@ -3909,6 +3973,9 @@ function draw() {
 
         c.fillRect(0, 0, canvas.width, canvas.height);
         c.strokeStyle = "rgba(1, 1, 1, 0)";
+        c.strokeStyle = "black";
+
+c.strokeRect(0, 0, canvas.width, canvas.height);
 
 		var vertex1 = {x:leftX, y:leftY, z:leftZ};
     var vertex2 = {x:rightX, y:leftY, z:leftZ};
@@ -4591,8 +4658,8 @@ element = elements[button1%(elements.length)];
 // var shiftup = 6.2/2.5 * boxScaled;
 // c.fillText(element, 1000, 1000);
 // var shiftup = 6.8/2.5 * boxScaled;
-//c.fillText(element, 160,1250);//1000)//1200);//1800);// 800)//200);//150, 200);//130, 200);//120, 200);//100, 300);//1000, 1000);
-c.fillText(element, 100, 600);//160,600);//1250);
+c.fillText(element, 160,550);//500);//400);//1250);//1000)//1200);//1800);// 800)//200);//150, 200);//130, 200);//120, 200);//100, 300);//1000, 1000);
+
 
 }
 
