@@ -29,9 +29,15 @@
     </table> -->
   
   
+<h1>Ideal Gas Simulator</h1>
 
 
-<p>See the particles that make the gasses we see. Observe how different factors can affect the distributions of speeds and the general behavior of the gas.</p>
+
+
+<p>How do the collective motions of many atoms give rise to the macroscopic laws of thermodynamics?
+  Below, you will see a physical model of an ideal gas which I have made, modeling these microscopic particles as ideal rigid spheres which can collide with each other. 
+  See the particles that make the gasses we see. Observe how different factors can affect the distributions of speeds and the general behavior of the gas.
+</p>
 
 
 
@@ -56,7 +62,7 @@
 
 <td>
   <input type="range" min="5" max="20" value="14" id="volume_slider" oninput="myVolumeSlider()">
-  <p>Volume: <span id="volDisp">14e-27 cubic meters.</span></p>
+  <p>Volume: <span id="volDisp">14e-27 m^3</span></p>
 
 </td>
 
@@ -2605,10 +2611,14 @@ c.fillStyle = `rgb(
 		${r * (scalingBrightness+ambient)}, 
 		${g * (scalingBrightness+ambient)}, 
 		${b * (scalingBrightness+ambient)})`	
+// c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${0})`
 c.strokeStyle = `rgb(
-		${0}, 
-		${0}, 
-		${0})`
+		${r * (scalingBrightness+ambient)}, 
+		${g * (scalingBrightness+ambient)}, 
+		${b * (scalingBrightness+ambient)})`	
 		c.lineWidth = 1;
     
 c.beginPath();
@@ -3994,50 +4004,58 @@ lengthOfAxisZ = box.depth;
 
 c.lineWidth = 2; 
 
+// c.strokeStyle = `rgb(
+// 		${255}, 
+// 		${0}, 
+// 		${0})`
+// c.fillStyle = `rgb(
+// 		${255}, 
+// 		${0}, 
+// 		${0})`
+
+
+
+//     c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
+// c.fillStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
+
 c.strokeStyle = `rgb(
-		${255}, 
-		${0}, 
-		${0})`
+		${100}, 
+		${100}, 
+		${100})`
 c.fillStyle = `rgb(
-		${255}, 
-		${0}, 
-		${0})`
-
-
-
-    c.strokeStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
-c.fillStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
-
+		${100}, 
+		${100}, 
+		${100})`
     
 //arrow({x:0, y:0, z:0}, {x:lengthOfAxisX, y:0, z:0}, {x:0, y:0, z:1}, 0*lengthOfAxisX/20,arrowAngle);/
 //arrow({x:leftX, y:leftY, z:leftZ}, {x:rightX, y:0, z:0}, {x:0, y:0, z:1}, 0*lengthOfAxisX/20,arrowAngle);
 arrow(vertex1, subtract(vertex2, vertex1), {x:0, y:0, z:1}, 0*lengthOfAxisX/20,arrowAngle);
 
-c.strokeStyle = `rgb(
-		${0}, 
-		${255}, 
-		${0})`
-c.fillStyle = `rgb(
-		${0}, 
-		${255}, 
-		${0})`
+// c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${255}, 
+// 		${0})`
+// c.fillStyle = `rgb(
+// 		${0}, 
+// 		${255}, 
+// 		${0})`
 
 
 
-    c.strokeStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
-c.fillStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
+//     c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
+// c.fillStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
 
 
 //arrow({x:0, y:0, z:0}, {x:0, y:lengthOfAxisY, z:0}, {x:1, y:0, z:0}, 0*lengthOfAxisX/20,arrowAngle);
@@ -4045,24 +4063,24 @@ c.fillStyle = `rgb(
 arrow(vertex1, subtract(vertex3, vertex1), {x:1, y:0, z:0}, 0*lengthOfAxisX/20,arrowAngle);
 
 
-c.strokeStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
-c.fillStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
+// c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
+// c.fillStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
 
 
-    c.strokeStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
-c.fillStyle = `rgb(
-		${0}, 
-		${0}, 
-		${255})`
+//     c.strokeStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
+// c.fillStyle = `rgb(
+// 		${0}, 
+// 		${0}, 
+// 		${255})`
 
 //arrow({x:0, y:0, z:0}, {x:0, y:0, z:lengthOfAxisZ}, {x:0, y:1, z:0}, 0*lengthOfAxisX/20,arrowAngle);
 // arrow({x:leftX, y:leftY, z:leftZ}, {x:0, y:0, z:lengthOfAxisZ}, {x:0, y:1, z:0}, 0*lengthOfAxisX/20,arrowAngle);
