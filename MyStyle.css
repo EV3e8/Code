@@ -260,7 +260,7 @@ margin: 10px;
 
 .controlling2 #myCanvas {
     /* position: static; */
-    width: 95%;
+    width: 100%;/*#95%;*/
     height: auto;
         position: relative; 
     top: var(--canvas-top);
